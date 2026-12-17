@@ -1,0 +1,14 @@
+# Large/raw research data are supplied separately.
+/data/raw/
+
+# Generated artifacts
+/outputs/*
+!/outputs/.gitkeep
+
+# MATLAB/editor/OS files
+*.asv
+*.autosave
+*.m~
+.DS_Store
+__MACOSX/
+openresearch_local_config.m
