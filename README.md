@@ -1,4 +1,4 @@
-# The role of river discharge timing in seasonal freshwater storage and stratification on Arctic shelves
+# The role of the seasonal distribution of river discharge in freshwater storage and stratification on Arctic shelves
 
 **Min Zhao, Diandian Bai and Huapeng Qin**
 
@@ -44,6 +44,6 @@ Follow [DATA.md](DATA.md) to set up the original products, preparation files and
 
 ## Citation and terms
 
-Zhao, M., Bai, D., & Qin, H. (2026). *The role of river discharge timing in seasonal freshwater storage and stratification on Arctic shelves (MATLAB code and derived data)* (Version 1.0.0) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.25316533](https://doi.org/10.5281/zenodo.25316533)
+Zhao, M., Bai, D., & Qin, H. (2026). *The role of the seasonal distribution of river discharge in freshwater storage and stratification on Arctic shelves (MATLAB code and derived data)* (Version 1.0.0) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.25316533](https://doi.org/10.5281/zenodo.25316533)
 
 The [MIT License](LICENSE) covers the authors’ MATLAB code. Please cite the original providers for the data used in your analysis. Their attribution and usage terms continue to apply.
